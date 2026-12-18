@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-Hi I'm SEDA :}
+Hi I'm SEDA
